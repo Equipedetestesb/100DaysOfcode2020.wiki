@@ -9,11 +9,10 @@ Início: 02/03/2020(Segunda)
 -------------------------------
 
 * Segunda - Daniel
-* Terça - 
-* Quarta - 
-* Quinta - 
-* Sábado - 
-* Domingo - 
+* Terça - Jhon
+* Quarta - Adriana
+* Quinta - Jander
+* Sexta - Adriana
 -------------------------------
 Final: 
 ------------------------------
