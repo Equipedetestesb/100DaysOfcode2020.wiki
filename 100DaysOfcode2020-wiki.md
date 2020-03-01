@@ -25,7 +25,7 @@ PROJETO JAVA - FERRAMENTAS E CONFIGURAÇÕES
 
 
 
-PADRÕES UTILIZADOS NO PROJETO [Java] [Ruby] [Outros Assuntos de Teste]
+PADRÕES UTILIZADOS NO PROJETO [Java] [Outros Assuntos de Teste]
 Para melhor organizar e facilitar, é importante utilizar os seguintes padrões:
 
 -----------------------------------------------------------------------
