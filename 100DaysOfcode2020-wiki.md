@@ -22,6 +22,19 @@ PROJETO JAVA - FERRAMENTAS E CONFIGURAÇÕES
 -------------------------------------------
 
 [Indicar abaixo quais serão as ferramentas e configurações utilizadas no Projeto Java]
+1) Java Development Kit:
+https://java.com/en/download/faq/develop.xml
+2) Eclipse:
+-http://www.eclipse.org/
+3) Apache Maven:
+http://maven.apache.org/download.cgi
+
+
+Videos[Java 8]
+-https://www.youtube.com/watch?v=q84ncDh4ln0
+-https://www.youtube.com/watch?v=4EyhqB-JIXs
+-https://www.youtube.com/watch?v=fX2qM3JOyaM
+-https://www.youtube.com/watch?v=E34Rduqrf2M
 
 
 
