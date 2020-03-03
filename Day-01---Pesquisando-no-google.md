@@ -11,7 +11,7 @@ import java.util.concurrent.TimeUnit;
 public class PesquisaTest {
     @Test // sinalização de que a classe receberá métodos de teste
     public void testFazerPesquisa(){
-        System.setProperty("webdriver.chrome.driver", "C:\\Driver_chrome\\chromedriver.exe");//o caminho onde está o driver
+        System.setProperty("webdriver.chrome.driver", "C:\\100DaysOfCode2Java\Drivers\\chromedriver.exe");//o caminho onde está o driver
         WebDriver navegador = new ChromeDriver();//instância que abre o browser
         navegador.manage().timeouts().implicitlyWait(5, TimeUnit.SECONDS);//aguarda 5 segundos para garantir que todas as informações sejam carregadas na página
 
